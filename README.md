@@ -1,4 +1,7 @@
 # 🎓 Student Performance Analysis Dashboard
+## 🚀 Live Demo
+
+[Click Here to Open My Dashboard](https://student-performance-analysis-3qoqr9kkiubd92cuqfgnhx.streamlit.app/)
 
 ## About Project
 This is a Python-based Student Performance Analysis Dashboard built using Streamlit and Pandas.
